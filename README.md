@@ -17,8 +17,8 @@ recentres. Both need a Monado that offers libmonado.
 ## Installing
 
 Download `Mirador-<version>-setup.exe` from [Releases](https://github.com/feimos-dev/Mirador/releases/latest) and run
-it. It needs Windows 10 version 2004 or newer, x64. The installer and Mirador's programs are signed by Finn Zeruhn.
-Mirador downloads Monado itself, and installs OpenLamina for OpenVR games when you ask it to.
+it. Requires Windows 10 version 2004 or newer, x64. The installer and Mirador's programs are signed by Finn Zeruhn.
+Mirador downloads Monado itself, and installs OpenLamina (OpenComposite) for OpenVR games when you ask it to.
 
 ## Building
 
