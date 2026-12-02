@@ -14,7 +14,11 @@ dashboard, a bar the system button opens over the home and over games, with the 
 button, the desktop on a panel (the laser is the mouse) and an exit button. Holding the system button for a second
 recentres. Both need a Monado that offers libmonado.
 
-Work in progress: nothing is released yet.
+## Installing
+
+Download `Mirador-<version>-setup.exe` from [Releases](https://github.com/feimos-dev/Mirador/releases/latest) and run
+it. It needs Windows 10 version 2004 or newer, x64. The installer and Mirador's programs are signed by Finn Zeruhn.
+Mirador downloads Monado itself, and installs OpenLamina for OpenVR games when you ask it to.
 
 ## Building
 
