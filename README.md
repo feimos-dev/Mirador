@@ -52,11 +52,11 @@ CI (`.github/workflows/`):
   its release (a new draft, or the release made on GitHub's release page), after checking the tag against `<Version>`.
 - `monado-weekly.yml` builds the bundled Monado: upstream Monado's `main` with `tools\build-monado.ps1`, checked by
   `tools\check-monado-build.ps1` and then started headless with an OpenXR app connecting
-  (`tools\check-monado-session.ps1`). On Mondays (and when started by hand) it signs the build and publishes it as a
+  (`tools\check-monado-session.ps1`). On Mondays (and when started by hand) it publishes the build as a
   prerelease `monado-<date>-<commit>`, which Mirador's helper downloads; it keeps the last two. A push that changes the
   recipe, the checks or the workflow builds and checks without publishing. Scheduled runs only start from `main`.
 
-Signing waits for the maintainer's approval; every other build is unsigned.
+Signing a release waits for the maintainer's approval; every other build, the weekly Monado included, is unsigned.
 
 ## Layout
 
